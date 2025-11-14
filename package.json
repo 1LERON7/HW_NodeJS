@@ -1,0 +1,25 @@
+{
+  "name": "hw_numbers_js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1LERON7/HW_Numbers_js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/1LERON7/HW_Numbers_js/issues"
+  },
+  "homepage": "https://github.com/1LERON7/HW_Numbers_js#readme",
+  "dependencies": {
+    "nanoid": "^5.1.6"
+  }
+}
